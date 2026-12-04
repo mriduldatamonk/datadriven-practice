@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Medium | 2026-12-04 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Medium | 2026-12-02 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Easy | 2026-12-01 |
 | [Ad Revenue by Age Bucket](./practice/sql/ad-revenue-by-age-bucket) | SQL | Medium | 2026-11-30 |
