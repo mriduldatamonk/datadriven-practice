@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [First Time Learners Per Day](./practice/sql/first-time-learners-per-day) | SQL | Medium | 2026-10-08 |
 | [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Medium | 2026-10-07 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
-| [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Easy | 2026-10-05 |
+| [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-10-05 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-05 |
 | [Longest Running Pipeline](./practice/sql/longest-running-pipeline) | SQL | Medium | 2026-10-05 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
