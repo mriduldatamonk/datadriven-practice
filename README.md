@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Solo Act](./practice/python/the-solo-act) | Python | Medium | 2026-12-08 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Hard | 2026-12-04 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-02 |
