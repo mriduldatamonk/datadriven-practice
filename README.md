@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-08 |
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-08 |
 | [The Solo Act](./practice/python/the-solo-act) | Python | Medium | 2026-12-08 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
