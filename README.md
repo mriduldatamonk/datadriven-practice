@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-08 |
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-08 |
