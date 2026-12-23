@@ -48,7 +48,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
 | [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-07 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
-| [Users Per Device Type](./practice/sql/users-per-device-type) | SQL | Medium | 2026-10-05 |
+| [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-10-05 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-05 |
 | [Taking Its Sweet Time](./practice/sql/taking-its-sweet-time) | SQL | Medium | 2026-10-05 |
 | [The Ones Nobody Calls](./practice/sql/the-ones-nobody-calls) | SQL | Hard | 2026-10-04 |
