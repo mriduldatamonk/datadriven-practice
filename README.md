@@ -22,7 +22,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
 | [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-04 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-02 |
-| [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-12-01 |
+| [One Sitting](./practice/sql/one-sitting) | SQL | Medium | 2026-12-01 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-30 |
 | [Repeat Offenders](./practice/sql/repeat-offenders) | SQL | Hard | 2026-11-27 |
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
