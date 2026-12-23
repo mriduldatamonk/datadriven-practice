@@ -12,7 +12,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-18 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-12-17 |
 | [Latest Version Per Service](./practice/sql/latest-version-per-service) | SQL | Medium | 2026-12-17 |
-| [Never-Ordered Products](./practice/sql/never-ordered-products) | SQL | Easy | 2026-12-16 |
+| [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-12-16 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-16 |
 | [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
 | [Top 10 Batch Jobs](./practice/sql/top-10-batch-jobs) | SQL | Medium | 2026-12-14 |
