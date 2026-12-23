@@ -46,7 +46,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-10-09 |
 | [First Day of Class](./practice/sql/first-day-of-class) | SQL | Medium | 2026-10-08 |
-| [Service Budget per Head](./practice/sql/service-budget-per-head) | SQL | Hard | 2026-10-07 |
+| [Stretched Thin](./practice/sql/stretched-thin) | SQL | Hard | 2026-10-07 |
 | [The Long Tail](./practice/sql/the-long-tail) | SQL | Medium | 2026-10-06 |
 | [Screen Presence](./practice/sql/screen-presence) | SQL | Medium | 2026-10-05 |
 | [Between the Spaces](./practice/sql/between-the-spaces) | SQL | Medium | 2026-10-05 |
