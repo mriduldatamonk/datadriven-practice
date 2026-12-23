@@ -36,7 +36,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-10-26 |
 | [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-26 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-25 |
-| [Users With Admin Tokens](./practice/sql/users-with-admin-tokens) | SQL | Easy | 2026-10-25 |
+| [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
 | [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-10-22 |
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-20 |
