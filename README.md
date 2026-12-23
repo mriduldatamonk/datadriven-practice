@@ -20,7 +20,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [The Running Total](./practice/python/the-running-total) | Python | Easy | 2026-12-08 |
 | [The Solo Act](./practice/python/the-solo-act) | Python | Medium | 2026-12-08 |
 | [Once and Only Once](./practice/sql/once-and-only-once) | SQL | Medium | 2026-12-06 |
-| [Recent Price Drops](./practice/sql/recent-price-drops) | SQL | Hard | 2026-12-04 |
+| [Window Shopping](./practice/sql/window-shopping) | SQL | Hard | 2026-12-04 |
 | [Below the Line](./practice/sql/below-the-line) | SQL | Easy | 2026-12-02 |
 | [Session-Fit Content](./practice/sql/session-fit-content) | SQL | Medium | 2026-12-01 |
 | [Act Your Age](./practice/sql/act-your-age) | SQL | Easy | 2026-11-30 |
