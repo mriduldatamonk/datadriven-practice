@@ -13,7 +13,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-12-17 |
 | [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-12-17 |
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-12-16 |
-| [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-16 |
+| [The Price of Attention](./practice/sql/the-price-of-attention) | SQL | Easy | 2026-12-16 |
 | [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
 | [Room to Run](./practice/sql/room-to-run) | SQL | Medium | 2026-12-14 |
 | [Proof of Presence](./practice/sql/proof-of-presence) | SQL | Hard | 2026-12-08 |
