@@ -10,7 +10,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 |---|---|---|---|
 | [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-12-19 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-18 |
-| [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-12-17 |
+| [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-12-17 |
 | [Latest Version Per Service](./practice/sql/latest-version-per-service) | SQL | Medium | 2026-12-17 |
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-12-16 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-16 |
