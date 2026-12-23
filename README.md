@@ -41,7 +41,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Making the Menu](./practice/sql/making-the-menu) | SQL | Easy | 2026-10-21 |
 | [Before the Clampdown](./practice/sql/before-the-clampdown) | SQL | Hard | 2026-10-20 |
 | [Where You Stand](./practice/sql/where-you-stand) | SQL | Hard | 2026-10-19 |
-| [Top Metric Values](./practice/sql/top-metric-values) | SQL | Easy | 2026-10-17 |
+| [People by the Numbers](./practice/sql/people-by-the-numbers) | SQL | Easy | 2026-10-17 |
 | [Kings of the Aisle](./practice/sql/kings-of-the-aisle) | SQL | Hard | 2026-10-15 |
 | [Back Again](./practice/sql/back-again) | SQL | Medium | 2026-10-11 |
 | [Barely Standing](./practice/sql/barely-standing) | SQL | Hard | 2026-10-09 |
