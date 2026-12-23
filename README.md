@@ -11,7 +11,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Carried Forward](./practice/sql/carried-forward) | SQL | Hard | 2026-12-19 |
 | [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-18 |
 | [Here Today](./practice/sql/here-today) | SQL | Medium | 2026-12-17 |
-| [Latest Version Per Service](./practice/sql/latest-version-per-service) | SQL | Medium | 2026-12-17 |
+| [Where Things Landed](./practice/sql/where-things-landed) | SQL | Medium | 2026-12-17 |
 | [Gathering Dust](./practice/sql/gathering-dust) | SQL | Easy | 2026-12-16 |
 | [Campaign Revenue Totals](./practice/sql/campaign-revenue-totals) | SQL | Easy | 2026-12-16 |
 | [The Repeat Review](./practice/python/the-repeat-review) | Python | Hard | 2026-12-14 |
