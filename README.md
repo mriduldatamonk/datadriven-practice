@@ -34,7 +34,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Rock Bottom](./practice/spark/rock-bottom) | Spark | Medium | 2026-10-27 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-27 |
 | [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-10-26 |
-| [Error Category Breakdown](./practice/sql/error-category-breakdown) | SQL | Medium | 2026-10-26 |
+| [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-26 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-25 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
 | [Skeleton Crew](./practice/sql/skeleton-crew) | SQL | Hard | 2026-10-22 |
