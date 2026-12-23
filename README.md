@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Department Running Totals](./practice/sql/department-running-totals) | SQL | Hard | 2026-12-19 |
-| [Top 2 Busiest API Slots](./practice/sql/top-2-busiest-api-slots) | SQL | Hard | 2026-12-18 |
+| [The Breaking Hours](./practice/sql/the-breaking-hours) | SQL | Hard | 2026-12-18 |
 | [Daily and Weekly Active Users](./practice/sql/daily-and-weekly-active-users) | SQL | Medium | 2026-12-17 |
 | [Latest Version Per Service](./practice/sql/latest-version-per-service) | SQL | Medium | 2026-12-17 |
 | [Never-Ordered Products](./practice/sql/never-ordered-products) | SQL | Easy | 2026-12-16 |
