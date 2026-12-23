@@ -28,7 +28,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Where the Data Breaks](./practice/sql/where-the-data-breaks) | SQL | Medium | 2026-11-26 |
 | [Median Failure Rate by Table](./practice/sql/median-failure-rate-by-table) | SQL | Hard | 2026-11-15 |
 | [The Holiday Top Shelf](./practice/sql/the-holiday-top-shelf) | SQL | Hard | 2026-11-11 |
-| [Click-Through by Campaign](./practice/sql/click-through-by-campaign) | SQL | Medium | 2026-11-01 |
+| [The Cold Shoulder](./practice/sql/the-cold-shoulder) | SQL | Medium | 2026-11-01 |
 | [The Long Sell](./practice/sql/the-long-sell) | SQL | Medium | 2026-10-29 |
 | [Stock Status](./practice/sql/stock-status) | SQL | Medium | 2026-10-28 |
 | [Rock Bottom](./practice/spark/rock-bottom) | Spark | Medium | 2026-10-27 |
