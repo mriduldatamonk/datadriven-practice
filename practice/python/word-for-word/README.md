@@ -1,8 +1,8 @@
-# The Repeat Review
+# Word for Word
 
-*The echo came back.*
+*Another store got this exact review*
 
-[Python · Hard · on DataDriven](https://datadriven.io/problems/the_repeat_review)
+[Python · Hard · on DataDriven](https://datadriven.io/problems/word_for_word)
 
 ## How it went
 
