@@ -33,7 +33,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mridul_datamonk), committe
 | [Nothing Left to Sell](./practice/sql/nothing-left-to-sell) | SQL | Medium | 2026-10-28 |
 | [Rock Bottom](./practice/spark/rock-bottom) | Spark | Medium | 2026-10-27 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-27 |
-| [Top Campaign by User Revenue](./practice/sql/top-campaign-by-user-revenue) | SQL | Medium | 2026-10-26 |
+| [Worth the Click](./practice/sql/worth-the-click) | SQL | Medium | 2026-10-26 |
 | [Anatomy of a Crash](./practice/sql/anatomy-of-a-crash) | SQL | Medium | 2026-10-26 |
 | [Nobody's Pager](./practice/sql/nobody-s-pager) | SQL | Easy | 2026-10-25 |
 | [Keys to the Kingdom](./practice/sql/keys-to-the-kingdom) | SQL | Easy | 2026-10-25 |
